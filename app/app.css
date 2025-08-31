@@ -1,0 +1,45 @@
+html, body {margin: 0;padding: 0;font-family: Verdana, sans-serif;}
+h4 {margin: 0;padding: 4px 8px;}
+ul {margin: 4px;list-style: none}
+ul ul {padding-left: 15px;}
+li:hover {cursor: pointer}
+a {text-decoration: none;}
+a, a:visited {color: darkblue;}
+a:hover, a:active, a.active {color: red;}
+*[class*='abs-'] {position: absolute;}
+.abs-left {left:0;}
+.abs-right {right:0;}
+.abs-top {top:0;}
+.abs-bottom {bottom:0;}
+.fullscreen {top: 0;bottom: 0;left: 0;right: 0;}
+.auto-hide {display: none;}
+.flex-center{display: flex; justify-content: center;}
+.t-center {text-align: center;}
+.panel {box-sizing: border-box;background-color: white;box-shadow: -1px -1px 4px lightgray}
+.active {border-color: red;}
+.btn {border: 2px outset lightgray; background-color: white; border-radius: 12px;padding: 2px 4px 1px}
+.btn:hover {cursor: pointer}
+.btn:active {background-color: white;color: lightgray; border-style: inset}
+.btn:focus, .btn.active {background-color: #f6f7ff; border-style: inset}
+.folder {list-style-image: url("icons/folder.png")}
+.file {list-style-image: url("icons/file.png")}
+.file.html {list-style-image: url("icons/file-html.png")}
+.file.css {list-style-image: url("icons/file-css.png")}
+.file.js {list-style-image: url("icons/file-js.png")}
+.file.php {list-style-image: url("icons/file-php.png")}
+.build {list-style-image: url("icons/build.png")}
+/*.folder::marker, .file::marker {width: 12px!important;vertical-align: bottom; margin-top: 7px}*/
+.h-90 {height: 90%}
+.h-95 {height: 95%}
+.h-100 {height: 100%}
+.w-5 {width: 5%}
+.w-25 {width: 25%}
+.w-50 {width: 50%}
+.w-70 {width: 70%}
+.w-85 {width: 85%}
+.p-1 {padding: 0.5em}
+#view, #controls {display: flex;}
+#frame {border: none;box-sizing: content-box;vertical-align: bottom;box-shadow: 0 0 20px lightgray;margin: 0 auto;}
+#components {min-width: 238px}
+.components-list__item[data-state='open' ] > .components-list {display: block}
+.components-list__item[data-state='close'] > .components-list {display: none}/**/

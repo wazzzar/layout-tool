@@ -1,0 +1,20 @@
+{
+    "name": "dmitriy/layout-tool.loc",
+    "description": "Layout Tool - make and test yours layouts",
+    "type": "project",
+    "require": {
+        "php": "^7.4",
+        "mobiledetect/mobiledetectlib": "^3.74"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Dmitriy",
+            "email": "isakov.dmitriy@list.ru"
+        }
+    ]
+}
